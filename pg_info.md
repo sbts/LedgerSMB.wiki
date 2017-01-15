@@ -1,0 +1,2 @@
+Maybe a way to identify a DB as a LedgerSMB db and possibly identify it to Users from a list
+- https://www.postgresql.org/docs/9.1/static/sql-comment.html looks possible, it has a COMMENT ON DATABASE possibility
